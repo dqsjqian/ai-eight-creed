@@ -6,6 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Made with ❤️ in Wuhan](https://img.shields.io/badge/Made%20with%20%E2%9D%A4%EF%B8%8F-in%20Wuhan-red.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#贡献)
+[![English](https://img.shields.io/badge/lang-English-blue.svg)](README.en.md)
 
 ---
 
